@@ -1,0 +1,10 @@
+# Model weights & caches
+*.bin
+*.safetensors
+__pycache__/
+.cache/
+*.pyc
+
+# OS
+Thumbs.db
+.DS_Store

@@ -1,0 +1,10 @@
+torch>=2.0.0
+transformers>=4.30.0
+streamlit>=1.20.0
+rouge-score
+PyPDF2
+python-docx
+nltk
+huggingface-hub
+accelerate
+numpy
